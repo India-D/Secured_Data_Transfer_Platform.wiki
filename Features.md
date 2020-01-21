@@ -1,4 +1,4 @@
-# Liste exhaustive des fonctionnalités
+# Liste des fonctionnalités
 
 * accéder à son historique d'envoi
 * créer un champ ou un bouton permettant d'ajouter des fichiers
