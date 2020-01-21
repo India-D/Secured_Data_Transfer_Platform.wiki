@@ -1,9 +1,11 @@
-<img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/wetransfer_logo.jpg" width="200" height="200">
+# Les deux principaux acteurs sur le transfert de données en ligne
+##  WeTransfer
+<img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/wetransfer_logo.jpg" width="100" height="100">
 
 WeTransfer est une plateforme de transfert de fichiers.
 
-Taille des fichiers 2go
 
+Taille des fichiers 2go
 Version payante WeTransferPlus 
 Taille des fichiers jusqu'à 20 Go
 Stockage de 100Go
@@ -12,7 +14,8 @@ Durée de
 
 documents suportés image vidéo film chanson
 
-<img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/google_drive_logo.png">
+## Framadrop
+
 
 Pas d’inscription
 Gratuit
