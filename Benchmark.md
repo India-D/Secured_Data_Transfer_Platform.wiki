@@ -1,0 +1,1 @@
+![](https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/wetransfer-logo.jpg)
