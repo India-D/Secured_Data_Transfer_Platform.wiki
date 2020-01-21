@@ -1,2 +1,2 @@
-<img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/wetransfer_logo.jpg">
+<img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/wetransfer_logo.jpg" width="200" height="200">
 <img src="https://github.com/India-D/Secured_Data_Transfer_Platform/blob/master/wiki_assets/google_drive_logo.png">
