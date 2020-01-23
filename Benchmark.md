@@ -28,3 +28,10 @@ WeTransfer est une plateforme de transfert de fichiers.
 ### Inconvénients
 * L'utilisateur a un choix limité en ce qui concerne la durée de mise à disposition du fichier.
 * Framadrop fixe également une limite concernant la taille des fichiers qui peuvent être envoyés.
+
+# Positionnement de Secured_Data_Transfer_Platform
+Secured_Data_Transfer_Platform permettra à l'utilisateur d'envoyer des fichiers sans limite de taille, grâce à son système de suppression automatique après téléchargement.
+
+Par ailleurs l'accès sera gratuit, et l'utilisateur pourra se créer un compte et mettre en favori un ou plusieurs destinataires.
+
+Grâce au cryptage la protection de ses données sera assurée et un système de double authentification sera effectué.
